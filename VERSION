@@ -1,0 +1,14 @@
+wemode_aif 1.0.0  (2026-06-16)
+
+Tested with:
+  Python 3.12
+  numpy 2.x
+  matplotlib 3.x
+Linux / macOS. numpy + matplotlib only; no other dependencies.
+
+Reproduction:
+  tests/validate_core.py        engine validation (fast)
+  scripts/run_all.py            main results -> results/*.json (~2.5 min)
+  figures/make_figures.py       main figures
+  scripts/run_robustness.py     robustness analyses -> results/robustness.json (~10-12 min)
+  figures/make_robustness_figures.py   robustness figures

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "wemode_aif: a computational formulation of the we-mode in social cognition"
+version: 1.0.0
+date-released: 2026-06-16
+authors:
+  - family-names: Grossmann
+    given-names: Tobias
+    orcid: "https://orcid.org/0000-0002-1116-6423"
+    affiliation: "Department of Psychology, University of Virginia"
+license: MIT
+abstract: >-
+  A computational formulation of the we-mode: active inference simulations that
+  derive three building blocks of shared social cognition (turning toward a
+  partner, coupling beliefs, and adopting a shared convention) and their
+  characteristic failures from free-energy minimization, with an independently
+  validated discrete active-inference engine, robustness analyses, and figures.
+keywords:
+  - we-mode
+  - shared intentionality
+  - active inference
+  - free energy
+  - social cognition
+references:
+  - type: software
+    title: "numpy"
+  - type: software
+    title: "matplotlib"
